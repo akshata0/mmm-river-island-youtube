@@ -1,4 +1,3 @@
-# mmm-river-island-youtube
 Can a Marketing Mix Model find what last-click hides?
 A Bayesian MMM inspired by Fospha's River Island YouTube case study
 The question
@@ -58,7 +57,7 @@ Last-click hid YouTube almost completely. It credited YouTube with £22k against
 The MMM recovered YouTube's value. Model 1 estimated £6.9m (within about 25% of the truth). Even the final model credits YouTube with about 125x more than last-click.
 Model 1 fooled itself on Email. Email spend spikes at Black Friday and Christmas, exactly when sales jump anyway. With no way to know it was Christmas, the model credited Email with £50.8m against a true £1.0m (about 49x too high).
 Fixing it step by step worked, but only partly. Holiday controls and spend-share priors brought Email's over-credit down from about 49x to 9x, and Search from about 4x to 2x.
-There is a trade-off. In models 2 and 3, YouTube dropped to about half its true value. The model estimated YouTube's carryover at about 0.28, much lower than in my simulation, so it under-credits YouTube's slow, long-lasting effect.
+There is a trade-off. In models 2 and 3, YouTube dropped to about half its true value. The model estimated YouTube's carryover at about 0.28, against a true value of 0.7 in my simulation, so it under-credits YouTube's slow, long-lasting effect.
 What I would recommend to a marketing team
 
 Based on model 3 alone, I would not move budget into Email or Search, because the model clearly over-credits channels that peak with the season. The strongest, most consistent signal across all three models is that YouTube is worth far more than last-click reports. Before scaling it, I would run a geo test (switching YouTube off in some regions and comparing sales) and use the result to calibrate the MMM. That is how teams validate MMMs in practice.
