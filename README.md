@@ -55,7 +55,7 @@ Total revenue credited to each channel over two years:
 | Search | £12.2m | £35.3m | £22.0m | **£18.5m** | **£8.3m** |
 | Email | £1.3m | £50.8m | £29.5m | **£9.4m** | **£1.0m** |
 
-![Last-click vs MMM vs truth](images/channel_comparison.png)
+![Last-click vs MMM vs truth](model%20com.png)
 
 ### What I found
 
